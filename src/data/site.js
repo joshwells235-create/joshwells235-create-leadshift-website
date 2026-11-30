@@ -219,19 +219,25 @@ export const logos = [
   ['arena-mail-digital', 'Arena Mail + Digital', 210, 73],
   ['centreville-bank', 'Centreville Bank', 172, 129],
   ['mmg-insurance', 'MMG Insurance', 138, 110],
+  ['lantheus', 'Lantheus', 223, 50],
   ['brunswick', 'Brunswick', 232, 40],
   ['burton-snowboards', 'Burton Snowboards', 256, 40],
+  ['bangor-savings-bank', 'Bangor Savings Bank', 216, 80],
   ['digital-fuel-capital', 'Digital Fuel Capital', 240, 47],
   ['optima-overnight', 'Optima Overnight', 235, 81],
+  ['netscout', 'NETSCOUT', 240, 34],
   ['elevation-3d', 'Elevation 3D', 229, 40],
   ['frontier-packaging', 'Frontier Packaging', 241, 52],
   ['interstate-specialty-products', 'Interstate Specialty Products', 237, 50],
   ['nocturne-luxury-villas', 'Nocturne Luxury Villas', 232, 49],
+  ['the-paper-store', 'The Paper Store', 240, 30],
   ['educators-resource', 'Educators Resource', 246, 85],
   ['port', 'PORT', 239, 110],
+  ['shawmut-design-and-construction', 'Shawmut Design and Construction', 174, 80],
   ['the-hunley-group', 'The Hunley Group', 238, 34],
   ['specialized-fabrication-equipment-group', 'Specialized Fabrication Equipment Group', 240, 92],
   ['stackry', 'Stackry', 239, 68],
+  ['dignity-and-wellness-patient-solutions', 'Dignity & Wellness Patient Solutions', 165, 80],
   ['wellist', 'Wellist', 235, 60],
   ['driv-lok', 'Driv-Lok', 231, 50],
   ['worthen', 'Worthen', 228, 116],
@@ -245,7 +251,7 @@ export const logos = [
 ].map(([file, name, w, h]) => ({ src: `/client-logos/${file}.png`, name, w, h }));
 // Alphabetical list used in the sentence under the marquee (concept copy).
 export const clientNamesSentence =
-  'LeadShift clients include Arena Mail + Digital, Brunswick, Burton Snowboards, Centreville Bank, Digital Fuel Capital, Driv-Lok, Edge Adhesives, Educators Resource, Elevation 3D, Frontier Packaging, The Hunley Group, Interstate Specialty Products, Lock N Lube, MMG Insurance, MSM, Nocturne Luxury Villas, Optima Overnight, Pioneer Square Brands, PORT, Specialized Fabrication Equipment Group, Stackry, Teamworks, Union Street Media, WCS Industries, Wellist and Worthen.';
+  'LeadShift clients include Arena Mail + Digital, Bangor Savings Bank, Brunswick, Burton Snowboards, Centreville Bank, Dignity & Wellness Patient Solutions, Digital Fuel Capital, Driv-Lok, Edge Adhesives, Educators Resource, Elevation 3D, Frontier Packaging, The Hunley Group, Interstate Specialty Products, Lantheus, Lock N Lube, MMG Insurance, MSM, NETSCOUT, Nocturne Luxury Villas, Optima Overnight, The Paper Store, Pioneer Square Brands, PORT, Shawmut Design and Construction, Specialized Fabrication Equipment Group, Stackry, Teamworks, Union Street Media, WCS Industries, Wellist and Worthen.';
 
 // The Leadership Lens (concept copy; cadence still to confirm, open decision #10).
 export const lens = {

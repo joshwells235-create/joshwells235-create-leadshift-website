@@ -80,7 +80,7 @@ The general pricing explanation: cost depends on how many people take part, how 
 - "Our partnership with LeadShift has been instrumental in helping us to develop strong portfolio leadership. With stronger leadership we've lowered execution risks and driven higher returns." David Dullum, President, Gladstone Investment Corporation
 - "LeadShift has been a great leadership development partner to Centreville Bank." Hal Horvat, CEO, Centreville Bank
 
-**Client logos** (24, in `assets/client-logos/`): Arena Mail + Digital, Brunswick, Centreville Bank, Digital Fuel Capital, Driv-Lok, Edge Adhesives, Educators Resource, Elevation 3D, Frontier Packaging, The Hunley Group, Interstate Specialty Products, Lock N Lube, MSM, Nocturne Luxury Villas, Optima Overnight, Pioneer Square Brands, PORT, Specialized Fabrication Equipment Group, Stackry, Teamworks, Union Street Media, WCS Industries, Wellist, Worthen. [concept]
+**Client logos** (26, in `assets/client-logos/`): Arena Mail + Digital, Brunswick, Burton Snowboards, Centreville Bank, Digital Fuel Capital, Driv-Lok, Edge Adhesives, Educators Resource, Elevation 3D, Frontier Packaging, The Hunley Group, Interstate Specialty Products, Lock N Lube, MMG Insurance, MSM, Nocturne Luxury Villas, Optima Overnight, Pioneer Square Brands, PORT, Specialized Fabrication Equipment Group, Stackry, Teamworks, Union Street Media, WCS Industries, Wellist, Worthen. [concept; Burton Snowboards and MMG Insurance added by Josh Nov 30, 2026]
 
 Not on record: review counts or ratings, retest scores, named client stories, statistics from completed Growth Indexes. All placeholders.
 

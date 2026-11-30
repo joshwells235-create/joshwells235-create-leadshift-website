@@ -218,7 +218,9 @@ export const facts = [
 export const logos = [
   ['arena-mail-digital', 'Arena Mail + Digital', 210, 73],
   ['centreville-bank', 'Centreville Bank', 172, 129],
+  ['mmg-insurance', 'MMG Insurance', 138, 110],
   ['brunswick', 'Brunswick', 232, 40],
+  ['burton-snowboards', 'Burton Snowboards', 256, 40],
   ['digital-fuel-capital', 'Digital Fuel Capital', 240, 47],
   ['optima-overnight', 'Optima Overnight', 235, 81],
   ['elevation-3d', 'Elevation 3D', 229, 40],
@@ -243,7 +245,7 @@ export const logos = [
 ].map(([file, name, w, h]) => ({ src: `/client-logos/${file}.png`, name, w, h }));
 // Alphabetical list used in the sentence under the marquee (concept copy).
 export const clientNamesSentence =
-  'LeadShift clients include Arena Mail + Digital, Brunswick, Centreville Bank, Digital Fuel Capital, Driv-Lok, Edge Adhesives, Educators Resource, Elevation 3D, Frontier Packaging, The Hunley Group, Interstate Specialty Products, Lock N Lube, MSM, Nocturne Luxury Villas, Optima Overnight, Pioneer Square Brands, PORT, Specialized Fabrication Equipment Group, Stackry, Teamworks, Union Street Media, WCS Industries, Wellist and Worthen.';
+  'LeadShift clients include Arena Mail + Digital, Brunswick, Burton Snowboards, Centreville Bank, Digital Fuel Capital, Driv-Lok, Edge Adhesives, Educators Resource, Elevation 3D, Frontier Packaging, The Hunley Group, Interstate Specialty Products, Lock N Lube, MMG Insurance, MSM, Nocturne Luxury Villas, Optima Overnight, Pioneer Square Brands, PORT, Specialized Fabrication Equipment Group, Stackry, Teamworks, Union Street Media, WCS Industries, Wellist and Worthen.';
 
 // The Leadership Lens (concept copy; cadence still to confirm, open decision #10).
 export const lens = {

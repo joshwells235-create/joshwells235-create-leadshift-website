@@ -12,7 +12,7 @@ The concept's JSON-LD block (top of `reference/homepage-concept.html`) already e
 - **Founded:** 1997. **Organizations served:** more than 200, many of them for more than a decade. [concept]
 - **Clients concentrated in:** financial services, insurance, life sciences and manufacturing. **Area served:** United States. [concept]
 - **Headquarters:** 100 Front Street, Suite 400, Worcester, MA 01608. Worcester is the only office to show (Hyannis is gone). [concept; Josh 2026-10-20]
-- **Phone:** (508) 778-1300. [concept]
+- **Phone:** none on the site. Josh, Dec 1, 2026: drop the old (508) 778-1300 number for now.
 - **Also on the live site:** fax (508) 778-1322, info@leadshift.com, linkedin.com/company/leadshiftgroup. Confirm before reusing. [live]
 
 ## People

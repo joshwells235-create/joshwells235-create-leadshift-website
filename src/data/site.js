@@ -11,9 +11,6 @@ export const firm = {
     'LeadShift is a business performance coaching firm based in Worcester, Massachusetts. We help you build the managers, leaders and leadership teams a growing company needs, so the business performs without you carrying it.',
   tagline: 'Business performance coaching, Worcester, Massachusetts',
   founded: '1997',
-  phone: '(508) 778-1300',
-  phoneHref: 'tel:+15087781300',
-  phoneIntl: '+1-508-778-1300',
   address: {
     street: '100 Front Street, Suite 400',
     city: 'Worcester',

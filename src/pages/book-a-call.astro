@@ -29,7 +29,6 @@ const check = '<svg aria-hidden="true"><use href="#check"/></svg>';
           <li><Fragment set:html={check} />We tell you whether we're the right fit.</li>
           <li><Fragment set:html={check} /><Ph note="Book a call (F9)">[What you leave the call with]</Ph></li>
         </ul>
-        <p class="call">Prefer to call? <a href={firm.phoneHref}>{firm.phone}</a></p>
       </div>
 
       <div class="book-card">
@@ -70,7 +69,7 @@ const check = '<svg aria-hidden="true"><use href="#check"/></svg>';
             <div class="bk-done" role="status">
               <span class="bk-check" aria-hidden="true"><svg><use href="#check" /></svg></span>
               <p id="bk-summary"></p>
-              <p>Booking opens when the new site launches. Until then, call a partner at <a href={firm.phoneHref}>{firm.phone}</a>.</p>
+              <p>Booking opens when the new site launches.</p>
             </div>
             <div class="bk-act"><button class="btn btn-quiet" type="button" data-restart>Start again</button></div>
           </div>

@@ -12,7 +12,6 @@ export function organization() {
     url: firm.url,
     description: firm.descriptor,
     foundingDate: firm.founded,
-    telephone: firm.phoneIntl,
     address: {
       '@type': 'PostalAddress',
       streetAddress: firm.address.street,

@@ -28,12 +28,12 @@ import { firm, footerCols, lens } from '../data/site.js';
     <div class="foot-cols">
       {footerCols.map((col) => (
         <nav class="fcol" aria-label={col.title}>
-          <h2>{col.title}</h2>
+          <p class="fh">{col.title}</p>
           <ul>{col.links.map(([label, href]) => <li><a href={href}>{label}</a></li>)}</ul>
         </nav>
       ))}
       <div class="fcol">
-        <h2>Headquarters</h2>
+        <p class="fh">Headquarters</p>
         <ul>
           <li>{firm.address.street}<br />{firm.address.city}, {firm.address.region} {firm.address.postal}</li>
           <li><a class="phone" href={firm.phoneHref}>{firm.phone}</a></li>
